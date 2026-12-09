@@ -58,7 +58,7 @@ export default function App() {
         <Page />
       </main>
       <footer>
-        <p>The house always wins, but now you know why. A math final project by Chrissy.</p>
+        <p>A math final project made by Christine Samons.</p>
       </footer>
     </div>
   )

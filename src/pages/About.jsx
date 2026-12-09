@@ -4,17 +4,16 @@ export default function About() {
   return (
     <>
       <PageHead level="About" icon="📖" title="About This Project">
-        The Probability Casino is an interactive website made for a math final project. It teaches probability
-        by letting you play casino-style games and compare what the math predicts with what actually happens.
+        The Probability Casino is an interactive website made to show proability in action.
       </PageHead>
 
       <Lesson title="How to use it">
         <ol className="steps">
-          <li><strong>Play a few rounds by hand</strong> to get a feel for each game.</li>
-          <li><strong>Run the simulator</strong> (100, 1,000, or 10,000 trials) to see the long-run pattern.</li>
-          <li><strong>Compare</strong> the theoretical probability (gold) to your experimental results.</li>
-          <li><strong>Read the math section</strong> under each table to see why the numbers come out the way they do.</li>
-          <li><strong>Cash out</strong> with the quiz at the end.</li>
+          <li>Play a few rounds by hand to get a feel for each game.</li>
+          <li>Run the simulator (100, 1,000, or 10,000 trials) to see the long-run pattern.</li>
+          <li>Compare the theoretical probability (gold) to your experimental results.</li>
+          <li>Read the math section under each table to see why the numbers come out the way they do.</li>
+          <li>Cash out with the quiz at the end.</li>
         </ol>
       </Lesson>
 

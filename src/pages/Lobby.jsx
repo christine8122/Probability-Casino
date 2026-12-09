@@ -4,14 +4,12 @@ export default function Lobby() {
   return (
     <>
       <section className="hero">
-        <p className="eyebrow">Welcome, high roller</p>
+        <p className="eyebrow">Welcome to my project!</p>
         <h1>The Probability <em>Casino</em></h1>
         <p className="lede">
-          Every game in a casino runs on probability. Walk through the tables, play a few rounds,
-          then run thousands of simulated games to see the math play out for real.
+          Every game in a casino runs on probability. Play the games to test it!
         </p>
         <div className="hero-actions">
-          <a href="#coin" className="btn btn-gold">Start at Table 1 →</a>
           <a href="#about" className="btn btn-ghost">How it works</a>
         </div>
         <div className="hero-chips" aria-hidden="true">
@@ -24,7 +22,7 @@ export default function Lobby() {
 
       <section className="big-idea">
         <div>
-          <h2>The one formula behind every table</h2>
+          <h2>The formula behind every table</h2>
           <div className="formula big">
             P(event) = <span className="frac"><span>favorable outcomes</span><span>total possible outcomes</span></span>
           </div>
@@ -32,7 +30,7 @@ export default function Lobby() {
         <p>
           The <strong>theoretical probability</strong> is what the math predicts. The <strong>experimental
           probability</strong> is what actually happens when you play. At every table you'll see both side by side,
-          and you'll watch them get closer the more you play.
+          and you can watch them get closer the more you play.
         </p>
       </section>
 
